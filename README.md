@@ -1,10 +1,8 @@
 <div align="center">
 
-# Aymen Ouerghi
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:238636&height=160&section=header&text=Aymen%20Ouerghi&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20end-to-end%20AI%20systems%20that%20ship&descAlignY=58&descSize=16" width="100%"/>
 
 **AI Engineering Student @ ESPRIT · Agentic Systems · NLP · MLOps**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:238636&height=160&section=header&text=Aymen%20Ouerghi&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20end-to-end%20AI%20systems%20that%20ship&descAlignY=58&descSize=16" width="100%"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=3FB950&center=true&vCenter=true&width=700&lines=Multi-agent+systems+%C2%B7+LangGraph+%C2%B7+MCP;RAG+%C2%B7+Whisper+%C2%B7+LLM+pipelines;FastAPI+%C2%B7+Neo4j+%C2%B7+Docker;Looking+for+PFE+internship+%E2%80%94+Jan%2FFeb+2027)](https://github.com/ymen200)
 
@@ -123,7 +121,7 @@ AI-assisted STM32 development & testing (ACTIA × ESPRIT).
 <br/>
 
 - **[MLops-churn-prediction](https://github.com/ymen200/MLops-churn-prediction)** — End-to-end MLOps churn pipeline: Scikit-learn, FastAPI, Prefect, MLflow, Docker, Elasticsearch/Kibana
-- **[DevOps-AppGestionDesProjets](https://github.com/ymen200/DevOps-AppGestionDesProjets)** — Jenkins CI/CD for Spring Boot + Angular (Maven, SonarQube, Docker, K8s, Prometheus, Grafana)
+- **[DevOps-AppGestionDesProjets](https://github.com/ymen200/DevOps-AppGestionDesProjets)** *(coursework)* — Jenkins CI/CD on a forked Spring Boot + Angular course repo (Maven, SonarQube, Docker, K8s, Prometheus, Grafana)
 - **[lissan-tunisien](https://github.com/ymen200/lissan-tunisien)** — Exploration of NLP for Tunisian dialect
 - **[Inject-Collect](https://github.com/ymen200/Inject-Collect)** — Data injection & collection workflows tied to the Nudge Sourcer module
 
