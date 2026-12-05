@@ -25,6 +25,7 @@
 <a href="#about">About</a> ·
 <a href="#experience">Experience</a> ·
 <a href="#featured-projects">Projects</a> ·
+<a href="#play">Play</a> ·
 <a href="#tech-stack">Stack</a> ·
 <a href="#lets-connect">Connect</a>
 
@@ -203,6 +204,18 @@ flowchart LR
 | [DevOps-AppGestionDesProjets](https://github.com/ymen200/DevOps-AppGestionDesProjets) | *Coursework (fork)* — Jenkins CI/CD practice |
 
 </details>
+
+<a id="play"></a>
+
+## 🎮 Play: Reward Designer
+
+<div align="center">
+
+<a href="https://reward-rover-lab.lovable.app"><img src="./assets/reward-designer.svg" width="100%" alt="Reward Designer — design a robot's rewards and watch it learn with Q-learning. Click to play."/></a>
+
+<sub>Tabular Q-learning in plain TypeScript · runs in your browser · <a href="https://reward-rover-lab.lovable.app">reward-rover-lab.lovable.app</a></sub>
+
+</div>
 
 <a id="tech-stack"></a>
 
