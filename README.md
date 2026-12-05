@@ -246,10 +246,6 @@ Open to **PFE internships**, technical collaborations and open-source work in **
 
 <sub>⭐ If one of my projects helped you, a star is always appreciated.</sub>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:238636,100:0d1117&height=100&section=footer"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:238636,100:ffffff&height=100&section=footer"/>
-  <img alt="" width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:238636,100:0d1117&height=100&section=footer"/>
-</picture>
+<img src="./assets/footer.svg" width="100%" alt="Let's build agents that ship — plan · act · observe · reflect"/>
 
 </div>
