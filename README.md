@@ -10,7 +10,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Aymen_Ouerghi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aymen-ouerghi-980bba246)
 [![Email](https://img.shields.io/badge/Email-aymen.ouerghi%40esprit.tn-238636?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aymen.ouerghi@esprit.tn)
-[![Portfolio](https://img.shields.io/badge/Portfolio-ymen200.github.io-238636?style=for-the-badge&logo=github&logoColor=white)](https://ymen200.github.io)
 [![Location](https://img.shields.io/badge/Tunis-Tunisia-238636?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 
 </div>
@@ -214,7 +213,6 @@ Open to **PFE internships**, technical collaborations, and open-source work in A
 - LinkedIn: [Aymen Ouerghi](https://www.linkedin.com/in/aymen-ouerghi-980bba246)
 - GitHub: [@ymen200](https://github.com/ymen200)
 - Email: [aymen.ouerghi@esprit.tn](mailto:aymen.ouerghi@esprit.tn)
-- Portfolio: [ymen200.github.io](https://ymen200.github.io)
 
 <div align="center">
 
