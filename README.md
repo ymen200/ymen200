@@ -193,19 +193,6 @@ Also: ESPRIT LearnLab Arena (Reinforcement Learning) · British Council English 
 
 ---
 
-## GitHub statistics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ymen200&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&hide=contribs"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ymen200&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=3fb950"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ymen200&theme=github-dark-blue&hide_border=true"/>
-
-</div>
-
----
-
 ## Let's connect
 
 Open to **PFE internships**, technical collaborations, and open-source work in AI agents, NLP, and MLOps.
