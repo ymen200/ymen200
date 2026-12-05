@@ -211,9 +211,9 @@ flowchart LR
 
 <div align="center">
 
-<a href="https://reward-rover-lab.lovable.app"><img src="./assets/reward-designer.svg" width="100%" alt="Reward Designer — design a robot's rewards and watch it learn with Q-learning. Click to play."/></a>
+<a href="https://ymen200.github.io/reward-designer/"><img src="./assets/reward-designer.svg" width="100%" alt="Reward Designer — design a robot's rewards and watch it learn with Q-learning. Click to play."/></a>
 
-<sub>Tabular Q-learning in plain TypeScript · runs in your browser · <a href="https://reward-rover-lab.lovable.app">reward-rover-lab.lovable.app</a></sub>
+<sub>Tabular Q-learning in plain TypeScript · runs in your browser · <a href="https://ymen200.github.io/reward-designer/">ymen200.github.io/reward-designer</a></sub>
 
 </div>
 
