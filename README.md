@@ -1,18 +1,17 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:238636&height=160&section=header&text=Aymen%20Ouerghi&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20end-to-end%20AI%20systems%20that%20ship&descAlignY=58&descSize=16"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:f6f8fa,100:238636&height=160&section=header&text=Aymen%20Ouerghi&fontSize=42&fontColor=0d1117&animation=fadeIn&fontAlignY=38&desc=Building%20end-to-end%20AI%20systems%20that%20ship&descAlignY=58&descSize=16"/>
-  <img alt="Aymen Ouerghi" width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:238636&height=160&section=header&text=Aymen%20Ouerghi&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20end-to-end%20AI%20systems%20that%20ship&descAlignY=58&descSize=16"/>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img alt="Aymen Ouerghi: Building end-to-end AI systems that ship" width="100%" src="assets/header-light.svg">
 </picture>
 
 **AI Engineering Student @ ESPRIT · Agentic Systems · NLP · MLOps**
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=3FB950&center=true&vCenter=true&width=700&lines=Agentic+B2B+outbound+%C2%B7+LangGraph+%C2%B7+MCP;Whisper+fine-tuned+on+Tunisian+dialect+%E2%80%94+about+13%25+WER;RAG+%C2%B7+FastAPI+%C2%B7+Neo4j+%C2%B7+Docker;Open+to+PFE+internship+%E2%80%94+Jan%2FFeb+2027)](https://github.com/ymen200)
+<sub>Agentic B2B outbound · LangGraph · MCP &nbsp;|&nbsp; Whisper fine-tuned on Tunisian dialect, about 13% WER &nbsp;|&nbsp; RAG · FastAPI · Neo4j · Docker<br>Open to PFE internship, Jan/Feb 2027</sub>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aymen_Ouerghi-238636?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aymen-ouerghi-980bba246)
-[![Email](https://img.shields.io/badge/Email-aymen.ouerghi%40esprit.tn-238636?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aymen.ouerghi@esprit.tn)
-[![Location](https://img.shields.io/badge/Tunis-Tunisia-238636?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aymen_Ouerghi-21262d?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aymen-ouerghi-980bba246)
+[![Email](https://img.shields.io/badge/Email-aymen.ouerghi%40esprit.tn-21262d?style=flat-square&logo=gmail&logoColor=white)](mailto:aymen.ouerghi@esprit.tn)
+[![Location](https://img.shields.io/badge/Tunis-Tunisia-21262d?style=flat-square&logo=googlemaps&logoColor=white)](#)
 
 <br/>
 
@@ -20,9 +19,11 @@
 |:---:|:---:|:---:|:---:|
 | Tunisian-dialect ASR | queryable in natural language | Addvocate · MoH · BH · ACTIA | Deep Learning Institute |
 
-</div>
-
 <br/>
+
+[Why me](#why-me) · [About](#about-me) · [Experience](#experience) · [Projects](#featured-projects) · [Tech stack](#tech-stack) · [Contact](#lets-connect)
+
+</div>
 
 ## Why me
 
@@ -114,11 +115,11 @@ Apollo  →  Playwright  →  LLM extract  →  Neo4j  →  MCP Sourcer  →  Fa
 - Confidence scoring, multi-source merge, Neo4j persistence
 - Sourcer packaged as an **MCP server**; campaign lifecycle via FastAPI + MCP
 
-![Python](https://img.shields.io/badge/Python-238636?style=flat-square&logo=python&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-238636?style=flat-square)
-![FastAPI](https://img.shields.io/badge/FastAPI-238636?style=flat-square&logo=fastapi&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-238636?style=flat-square)
-![Neo4j](https://img.shields.io/badge/Neo4j-238636?style=flat-square&logo=neo4j&logoColor=white)
+![Python](https://img.shields.io/badge/Python-21262d?style=flat-square&logo=python&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-21262d?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-21262d?style=flat-square&logo=fastapi&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-21262d?style=flat-square)
+![Neo4j](https://img.shields.io/badge/Neo4j-21262d?style=flat-square&logo=neo4j&logoColor=white)
 
 <details>
 <summary><strong>Architecture</strong></summary>
@@ -147,11 +148,11 @@ Audio  →  Whisper ASR  →  OCR meds  →  RAG protocols  →  Summary / telec
 - Medication OCR (OpenCV, EasyOCR) + RAG over treatment protocols (FAISS + reranker)
 - Live teleconsultation & consultation summarization
 
-![Whisper](https://img.shields.io/badge/Whisper-238636?style=flat-square)
-![OCR](https://img.shields.io/badge/OCR-238636?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-238636?style=flat-square)
-![FAISS](https://img.shields.io/badge/FAISS-238636?style=flat-square)
-![PyTorch](https://img.shields.io/badge/PyTorch-238636?style=flat-square&logo=pytorch&logoColor=white)
+![Whisper](https://img.shields.io/badge/Whisper-21262d?style=flat-square)
+![OCR](https://img.shields.io/badge/OCR-21262d?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-21262d?style=flat-square)
+![FAISS](https://img.shields.io/badge/FAISS-21262d?style=flat-square)
+![PyTorch](https://img.shields.io/badge/PyTorch-21262d?style=flat-square&logo=pytorch&logoColor=white)
 
 <details>
 <summary><strong>Architecture</strong></summary>
@@ -181,11 +182,11 @@ NL question  →  MiniLM retrieval  →  Oracle report  →  Redis cache  →  A
 - Semantic matching with Sentence Transformers (MiniLM)
 - Redis caching + Active Directory (LDAP) auth on the internal network
 
-![Django](https://img.shields.io/badge/Django-238636?style=flat-square&logo=django&logoColor=white)
-![MiniLM](https://img.shields.io/badge/MiniLM-238636?style=flat-square)
-![Oracle](https://img.shields.io/badge/Oracle-238636?style=flat-square&logo=oracle&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-238636?style=flat-square&logo=redis&logoColor=white)
-![LDAP](https://img.shields.io/badge/LDAP-238636?style=flat-square)
+![Django](https://img.shields.io/badge/Django-21262d?style=flat-square&logo=django&logoColor=white)
+![MiniLM](https://img.shields.io/badge/MiniLM-21262d?style=flat-square)
+![Oracle](https://img.shields.io/badge/Oracle-21262d?style=flat-square&logo=oracle&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-21262d?style=flat-square&logo=redis&logoColor=white)
+![LDAP](https://img.shields.io/badge/LDAP-21262d?style=flat-square)
 
 ### [EmbedAI / STM32 Buddy](https://github.com/ymen200/EmbedAI_STM32)
 
@@ -199,11 +200,11 @@ C code  →  Bi-LSTM /predict  →  FastAPI  →  VS Code extension  ·  Clang-T
 - FastAPI `/predict` + TypeScript VS Code extension
 - Clang/Clang-Tidy analysis chain & Unity/CMock tests
 
-![Bi-LSTM](https://img.shields.io/badge/Bi--LSTM-238636?style=flat-square)
-![FastAPI](https://img.shields.io/badge/FastAPI-238636?style=flat-square&logo=fastapi&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-238636?style=flat-square&logo=typescript&logoColor=white)
-![STM32](https://img.shields.io/badge/STM32-238636?style=flat-square)
-![XAI](https://img.shields.io/badge/XAI-238636?style=flat-square)
+![Bi-LSTM](https://img.shields.io/badge/Bi--LSTM-21262d?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-21262d?style=flat-square&logo=fastapi&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-21262d?style=flat-square&logo=typescript&logoColor=white)
+![STM32](https://img.shields.io/badge/STM32-21262d?style=flat-square)
+![XAI](https://img.shields.io/badge/XAI-21262d?style=flat-square)
 
 <details>
 <summary><strong>More projects</strong></summary>
@@ -219,42 +220,28 @@ C code  →  Bi-LSTM /predict  →  FastAPI  →  VS Code extension  ·  Clang-T
 
 ## Tech stack
 
-<div align="center">
-
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![C++](https://img.shields.io/badge/C%2F%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-
-### AI / ML
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Scikit--learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-
-### Backend & Data
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-
-### Frontend
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-
-### DevOps & MLOps
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge)
-![Prefect](https://img.shields.io/badge/Prefect-070E10?style=for-the-badge)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-</div>
+<table>
+<tr>
+<td><strong>Languages</strong></td>
+<td><img alt="Python" src="https://img.shields.io/badge/Python-21262d?style=flat-square&logo=python&logoColor=white"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-21262d?style=flat-square&logo=typescript&logoColor=white"> <img alt="C++" src="https://img.shields.io/badge/C%2F%2B%2B-21262d?style=flat-square&logo=cplusplus&logoColor=white"> <img alt="Java" src="https://img.shields.io/badge/Java-21262d?style=flat-square&logo=openjdk&logoColor=white"> <img alt="R" src="https://img.shields.io/badge/R-21262d?style=flat-square&logo=r&logoColor=white"></td>
+</tr>
+<tr>
+<td><strong>AI / ML</strong></td>
+<td><img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-21262d?style=flat-square&logo=pytorch&logoColor=white"> <img alt="Scikit--learn" src="https://img.shields.io/badge/Scikit--learn-21262d?style=flat-square&logo=scikitlearn&logoColor=white"> <img alt="LangChain" src="https://img.shields.io/badge/LangChain-21262d?style=flat-square"> <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-21262d?style=flat-square"> <img alt="OpenAI" src="https://img.shields.io/badge/OpenAI-21262d?style=flat-square&logo=openai&logoColor=white"></td>
+</tr>
+<tr>
+<td><strong>Backend & Data</strong></td>
+<td><img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-21262d?style=flat-square&logo=fastapi&logoColor=white"> <img alt="Django" src="https://img.shields.io/badge/Django-21262d?style=flat-square&logo=django&logoColor=white"> <img alt="Neo4j" src="https://img.shields.io/badge/Neo4j-21262d?style=flat-square&logo=neo4j&logoColor=white"> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-21262d?style=flat-square&logo=postgresql&logoColor=white"> <img alt="Redis" src="https://img.shields.io/badge/Redis-21262d?style=flat-square&logo=redis&logoColor=white"> <img alt="Oracle" src="https://img.shields.io/badge/Oracle-21262d?style=flat-square&logo=oracle&logoColor=white"></td>
+</tr>
+<tr>
+<td><strong>Frontend</strong></td>
+<td><img alt="Angular" src="https://img.shields.io/badge/Angular-21262d?style=flat-square&logo=angular&logoColor=white"></td>
+</tr>
+<tr>
+<td><strong>DevOps & MLOps</strong></td>
+<td><img alt="Docker" src="https://img.shields.io/badge/Docker-21262d?style=flat-square&logo=docker&logoColor=white"> <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-21262d?style=flat-square&logo=kubernetes&logoColor=white"> <img alt="Jenkins" src="https://img.shields.io/badge/Jenkins-21262d?style=flat-square&logo=jenkins&logoColor=white"> <img alt="MLflow" src="https://img.shields.io/badge/MLflow-21262d?style=flat-square"> <img alt="Prefect" src="https://img.shields.io/badge/Prefect-21262d?style=flat-square"> <img alt="Git" src="https://img.shields.io/badge/Git-21262d?style=flat-square&logo=git&logoColor=white"></td>
+</tr>
+</table>
 
 <details>
 <summary><strong>Education & certifications</strong></summary>
@@ -287,13 +274,3 @@ Open to **PFE internships**, technical collaborations, and open-source work in A
 - LinkedIn: [Aymen Ouerghi](https://www.linkedin.com/in/aymen-ouerghi-980bba246)
 - GitHub: [@ymen200](https://github.com/ymen200)
 - Email: [aymen.ouerghi@esprit.tn](mailto:aymen.ouerghi@esprit.tn)
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:238636,100:0d1117&height=100&section=footer"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:238636,100:f6f8fa&height=100&section=footer"/>
-  <img alt="" width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:238636,100:0d1117&height=100&section=footer"/>
-</picture>
-
-</div>
