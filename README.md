@@ -5,41 +5,27 @@
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:238636&height=160&section=header&text=Aymen%20Ouerghi&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20Agentic%20Systems%20%C2%B7%20NLP&descAlignY=60&descSize=15"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:ffffff,100:238636&height=160&section=header&text=Aymen%20Ouerghi&fontSize=42&fontColor=0d1117&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20Agentic%20Systems%20%C2%B7%20NLP&descAlignY=60&descSize=15"/>
-  <img alt="Aymen Ouerghi — AI Engineering Student" width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:238636&height=160&section=header&text=Aymen%20Ouerghi&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20Agentic%20Systems%20%C2%B7%20NLP&descAlignY=60&descSize=15"/>
-</picture>
+<img src="./assets/header.svg" width="100%" alt="Aymen Ouerghi — AI Engineer · Agentic Systems · Low-resource NLP"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1200&color=3FB950&center=true&vCenter=true&width=680&height=35&lines=I+build+agentic+AI+systems+that+ship;LangGraph+%C2%B7+MCP+%C2%B7+FastAPI+%C2%B7+RAG;Whisper+on+Tunisian+dialect+%E2%80%94+~13%25+WER)](https://github.com/ymen200)
+<img src="./assets/open-to-work.svg" width="100%" alt="Open to PFE internship — Jan / Feb 2027"/>
 
-<img src="https://img.shields.io/badge/%F0%9F%9F%A2_Open_to_PFE_internship-Jan%20%2F%20Feb%202027-238636?style=for-the-badge" alt="Open to PFE internship"/>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=3FB950&center=true&vCenter=true&width=700&height=40&lines=Open+to+PFE+internships+in+AI+Agents+%2F+NLP;LangGraph+%C2%B7+MCP+%C2%B7+FastAPI+%C2%B7+RAG;From+prototype+to+deployable+AI+systems)](https://github.com/ymen200)
+
+<a href="mailto:aymen.ouerghi@esprit.tn"><img src="https://img.shields.io/badge/Hire_me-3FB950?style=for-the-badge&logo=telegram&logoColor=white" alt="Hire me"/></a>
+<a href="https://www.linkedin.com/in/aymen-ouerghi-980bba246"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/ymen200?tab=repositories"><img src="https://img.shields.io/badge/Projects-000000?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/></a>
+<a href="#education--certifications"><img src="https://img.shields.io/badge/NVIDIA_DLI-7_certs-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA DLI"/></a>
+
+<br/><br/>
+
+<img src="./assets/highlights.svg" width="100%" alt="~13% WER on Tunisian dialect · 4 industry roles · ~41 Oracle reports · 7 NVIDIA DLI certs"/>
+
 <br/>
-<sub>📍 Tunis, Tunisia · 🎓 ESPRIT — AI Engineering (2027)</sub>
-
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/aymen-ouerghi-980bba246"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:aymen.ouerghi@esprit.tn"><img src="https://img.shields.io/badge/Email-238636?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://github.com/ymen200"><img src="https://img.shields.io/badge/GitHub-ymen200-24292F?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
-<img src="https://komarev.com/ghpvc/?username=ymen200&style=flat-square&color=238636&label=Profile+views" alt="Profile views"/>
-
-<br/><br/>
-
-<table>
-  <tr>
-    <td align="center" width="25%"><h3>~13%</h3><sub>WER · Tunisian ASR</sub></td>
-    <td align="center" width="25%"><h3>~41</h3><sub>Oracle reports via NL</sub></td>
-    <td align="center" width="25%"><h3>4</h3><sub>Industry roles</sub></td>
-    <td align="center" width="25%"><h3>7</h3><sub>NVIDIA DLI certs</sub></td>
-  </tr>
-</table>
 
 <a href="#about">About</a> ·
 <a href="#experience">Experience</a> ·
 <a href="#featured-projects">Projects</a> ·
 <a href="#tech-stack">Stack</a> ·
-<a href="#github-activity">Activity</a> ·
 <a href="#lets-connect">Connect</a>
 
 </div>
@@ -230,27 +216,7 @@ flowchart LR
 | **DevOps & MLOps** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white) ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white) ![Prefect](https://img.shields.io/badge/Prefect-070E10?style=flat-square) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
 | **Frontend** | ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![TypeScript](https://img.shields.io/badge/VS_Code_Extensions-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) |
 
-<a id="github-activity"></a>
-
-## 📈 GitHub activity
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ymen200&show_icons=true&hide_border=true&bg_color=0d1117&title_color=3FB950&icon_color=3FB950&text_color=c9d1d9&rank_icon=github"/>
-  <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=ymen200&show_icons=true&hide_border=true&title_color=238636&icon_color=238636&rank_icon=github"/>
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ymen200&layout=compact&hide_border=true&bg_color=0d1117&title_color=3FB950&text_color=c9d1d9"/>
-  <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ymen200&layout=compact&hide_border=true&title_color=238636"/>
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ymen200&bg_color=0d1117&color=c9d1d9&line=3FB950&point=ffffff&area=true&hide_border=true"/>
-  <img width="100%" alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=ymen200&bg_color=ffffff&color=0d1117&line=238636&point=0d1117&area=true&hide_border=true"/>
-</picture>
-
-</div>
+<a id="education--certifications"></a>
 
 ## 🎓 Education & certifications
 
