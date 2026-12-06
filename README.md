@@ -127,7 +127,7 @@ flowchart LR
 
 `Audio → Whisper → OCR → RAG → Summary`
 
-- Tunisian Whisper (**~13% WER / ~16% CER**)
+- Tunisian Whisper (**~13% WER / ~16% CER**) — [`tunisian-asr`](https://github.com/ymen200/tunisian-asr)
 - Medication OCR + protocol RAG
 - Teleconsult & consultation summary
 
@@ -198,6 +198,7 @@ flowchart LR
 
 | Project | Stack / note |
 |:--------|:-------------|
+| [tunisian-asr](https://github.com/ymen200/tunisian-asr) | Whisper fine-tune on TunSwitchTO · WER/CER · XAI — ASR backbone for [AnesthesiaGuard](https://github.com/ymen200/AnesthesiaGuard) |
 | [MLops-churn-prediction](https://github.com/ymen200/MLops-churn-prediction) | Scikit-learn · FastAPI · Prefect · MLflow · Docker |
 | [lissan-tunisien](https://github.com/ymen200/lissan-tunisien) | NLP exploration for Tunisian dialect |
 | [Inject-Collect](https://github.com/ymen200/Inject-Collect) | Data workflows tied to Nudge Sourcer |
