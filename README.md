@@ -178,7 +178,7 @@ flowchart LR
 
 `C code → Bi-LSTM → FastAPI → VS Code`
 
-- Bug detection on C (Devign) + XAI
+- Bug detection on C (Devign) + XAI — [`bilstm-detection-vulnerabilites-devign`](https://github.com/ymen200/bilstm-detection-vulnerabilites-devign)
 - `/predict` API + TypeScript extension
 - Clang-Tidy + Unity/CMock
 
@@ -199,6 +199,7 @@ flowchart LR
 | Project | Stack / note |
 |:--------|:-------------|
 | [tunisian-asr](https://github.com/ymen200/tunisian-asr) | Whisper fine-tune on TunSwitchTO · WER/CER · XAI — ASR backbone for [AnesthesiaGuard](https://github.com/ymen200/AnesthesiaGuard) |
+| [bilstm-detection-vulnerabilites-devign](https://github.com/ymen200/bilstm-detection-vulnerabilites-devign) | Bi-LSTM vulnerability detection on Devign · notebook — model backbone for [EmbedAI_STM32](https://github.com/ymen200/EmbedAI_STM32) |
 | [MLops-churn-prediction](https://github.com/ymen200/MLops-churn-prediction) | Scikit-learn · FastAPI · Prefect · MLflow · Docker |
 | [lissan-tunisien](https://github.com/ymen200/lissan-tunisien) | NLP exploration for Tunisian dialect |
 | [Inject-Collect](https://github.com/ymen200/Inject-Collect) | Data workflows tied to Nudge Sourcer |
